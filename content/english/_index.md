@@ -27,7 +27,7 @@ experience:
 
 ## I am Miguel Vidal,
 
-software developer, design and technology lover.
+software developer, design and technology enthusiast.
 
 Specialized in Android development with 3 years of experience.
 
