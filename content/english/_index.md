@@ -33,7 +33,7 @@ Specialized in Android development with 3 years of experience.
 
 Currently working in [Vexiza](https://vexiza.com/).
 
-[My curriculum](/CV-english-pdf.pdf)
+[My curriculum](/CV-en.pdf)
 
 ## My skills {#skills}
 

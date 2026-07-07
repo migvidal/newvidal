@@ -32,7 +32,7 @@ Especializado en desarrollo Android con 3 años de experiencia.
 
 Actualmente trabajando en [Vexiza](https://vexiza.com/).
 
-[Mi currículum](/CV-pdf.pdf)
+[Mi currículum](/CV-esp.pdf)
 
 ## Mis conocimientos {#skills}
 
