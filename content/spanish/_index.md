@@ -3,7 +3,7 @@ experience:
   title: Mi experiencia
   jobs:
     - start_date: sept. 2024
-      end_date: actualidad
+      end_date: sept. 2025
       title: Programador
       company: Vexiza
       description: Desarrollo de apps móviles (Android) y back-end.
@@ -17,12 +17,12 @@ experience:
       end_date: mayo 2022
       title: Desarrollador web y Android
       company: HP SCDS
-      description: Recibí formación en Android, Java y Spring Boot.
+      description: Formación en Android, Java y Spring Boot.
     - start_date: abr.
       end_date:  jul. 2021
       title: Desarrollador web
       company: Fiebre
-      description: Trabajé en webs con Shopify y Wordpress. Creé un script JS para superponer imágenes, reduciendo el trabajo de los diseñadores.
+      description: Trabajo en webs con Shopify y Wordpress.
 ---
 
 ## Soy Miguel Vidal,
@@ -30,28 +30,27 @@ desarrollador de software, aficionado al diseño y la tecnología.
 
 Especializado en desarrollo Android con 3 años de experiencia.
 
-Actualmente trabajando en [Vexiza](https://vexiza.com/).
-
 [Mi currículum](/CV-esp.pdf)
 
 ## Mis conocimientos {#skills}
 
-- He trabajado el SDK de Android tanto con Java y XML, como con Kotlin y Compose. Por ello, sé manejarme en proyectos modernos así como _legacy_.
+- He trabajado con proyectos Android modernos y _legacy_.
 
-- Poseo experiencia extensa con bibliotecas de GIS y mapas.
+- Poseo extensa experiencia con bibliotecas de GIS y mapas.
 
-- He aplicado arquitectura Clean, MVVM y seguido las mejores prácticas de diseño de software.
+- Sé reconocer y aplicar patrones arquitectónicos y de diseño.
 
-- También he trabajado en Back-end con .NET.
+- Adicionalmente he trabajado en _back-end_ con .NET.
 
 - He realizado proyectos web personales con HUGO y NextJS.
 
 ## Mis proyectos {#projects}
-##### [Web de Alba Vidal](https://github.com/migvidal/viwiki2)
+
+##### [Web de Alba Vidal](https://github.com/migvidal/tina-next-portfolio)
 Web portfolio de Alba Vidal, traductora audiovisual. [Ver online](https://albavidal.com)
-[![Web de Alba Vidal](/images/Alba-web.png)](https://github.com/migvidal/viwiki2)
+[![Web de Alba Vidal](/images/Alba-web.png)](https://github.com/migvidal/tina-next-portfolio)
 
 
-##### [ViWiki](https://github.com/migvidal/viwiki2)
-Cliente Android simple y elegante de Wikipedia. Por ahora, un POC.
-[![ViWiki](/images/viwiki.png)](https://github.com/migvidal/viwiki2)
+##### [Material Wiki](https://github.com/migvidal/material-wiki)
+Cliente Android simple de Wikimedia Commons. En desarrollo.
+[![ViWiki](/images/viwiki.png)](https://github.com/migvidal/material-wiki)
